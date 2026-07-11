@@ -1,0 +1,13 @@
+{
+  "projectId": "6b04ba4e-772c-4958-b95e-710dd383eb55",
+  "shape": "storybook",
+  "pkg": "apex-design-system",
+  "entry": "dist/index.js",
+  "buildCmd": "npm run build",
+  "storybookConfigDir": ".storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "readmeHeader": ".design-sync/conventions.md",
+  "overrides": {
+    "SiteHeader": { "cardMode": "column" }
+  }
+}

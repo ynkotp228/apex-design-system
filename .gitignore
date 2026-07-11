@@ -7,3 +7,10 @@ ds-bundle
 .design-sync/*.local
 
 *storybook.log
+
+# design-sync (transient / regenerated — durable set under .design-sync/ stays committed)
+.design-sync/sb-reference/
+.design-sync/learnings/
+.design-sync/.cache/
+.design-sync/node_modules
+.ds-sync/
